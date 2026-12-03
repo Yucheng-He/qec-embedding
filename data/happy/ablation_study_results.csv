@@ -1,0 +1,206 @@
+case,label,scale,F,UB,ParLB,W,J
+main,Main,1.0,283.0,12920.0,200.0,6460.0,641.4
+main,Main,1.5,283.0,12656.0,154.0,6328.0,613.12
+main,Main,2.0,285.0,12742.0,160.0,6371.0,619.84
+main,Main,2.5,285.0,11358.0,142.0,5679.0,583.16
+main,Main,3.0,285.0,10616.0,152.0,5308.0,573.3199999999999
+main,Main,3.5,296.0,10300.0,126.0,5150.0,565.0
+main,Main,4.0,287.0,10114.0,172.0,5057.0,575.28
+main,Main,4.5,285.0,9584.0,118.0,4792.0,535.6800000000001
+main,Main,5.0,283.0,8936.0,140.0,4468.0,531.72
+main,Main,5.5,288.0,8792.0,142.0,4396.0,534.84
+main,Main,6.0,288.0,8328.0,136.0,4164.0,522.56
+main,Main,6.5,286.0,8266.0,136.0,4133.0,519.3199999999999
+main,Main,7.0,289.0,8118.0,126.0,4059.0,514.36
+main,Main,7.5,292.0,7922.0,118.0,3961.0,509.44
+main,Main,8.0,291.0,7736.0,120.0,3868.0,505.72
+main,Main,8.5,292.0,7562.0,112.0,3781.0,499.24
+main,Main,9.0,296.0,7498.0,120.0,3749.0,505.96000000000004
+main,Main,9.5,310.0,7548.0,110.0,3774.0,515.96
+main,Main,10.0,308.0,7450.0,124.0,3725.0,519.0
+main,Main,10.5,317.0,7398.0,114.0,3699.0,521.96
+main,Main,11.0,321.0,7528.0,118.0,3764.0,530.56
+main,Main,11.5,346.0,7718.0,126.0,3859.0,563.36
+main,Main,12.0,348.0,7972.0,128.0,3986.0,571.44
+main,Main,12.5,340.0,7774.0,118.0,3887.0,554.48
+main,Main,13.0,364.0,8040.0,118.0,4020.0,583.8
+main,Main,13.5,355.0,8134.0,116.0,4067.0,575.6800000000001
+main,Main,14.0,388.0,8324.0,112.0,4162.0,610.48
+main,Main,14.5,382.0,8218.0,110.0,4109.0,601.36
+main,Main,15.0,415.0,8476.0,108.0,4238.0,638.52
+main,Main,15.5,427.0,8656.0,92.0,4328.0,646.12
+main,Main,16.0,417.0,8634.0,90.0,4317.0,634.6800000000001
+main,Main,16.5,450.0,8898.0,98.0,4449.0,676.96
+main,Main,17.0,465.0,9042.0,106.0,4521.0,698.84
+main,Main,17.5,488.0,9464.0,106.0,4732.0,730.28
+main,Main,18.0,501.0,9656.0,92.0,4828.0,740.12
+main,Main,18.5,514.0,9962.0,90.0,4981.0,758.24
+main,Main,19.0,547.0,10250.0,94.0,5125.0,799.0
+main,Main,19.5,579.0,10380.0,94.0,5190.0,833.6
+main,Main,20.0,590.0,10450.0,90.0,5225.0,844.0
+main,Main,20.5,597.0,10850.0,100.0,5425.0,864.0
+main,Main,21.0,601.0,10952.0,104.0,5476.0,872.04
+wo_continuous_embedding,w/o continuous embedding,1.0,283.0,15864.0,216.0,7932.0,708.28
+wo_continuous_embedding,w/o continuous embedding,1.5,284.0,15616.0,218.0,7808.0,705.3199999999999
+wo_continuous_embedding,w/o continuous embedding,2.0,283.0,15444.0,224.0,7722.0,703.88
+wo_continuous_embedding,w/o continuous embedding,2.5,283.0,16222.0,266.0,8111.0,740.44
+wo_continuous_embedding,w/o continuous embedding,3.0,283.0,15290.0,204.0,7645.0,690.8
+wo_continuous_embedding,w/o continuous embedding,3.5,283.0,14858.0,198.0,7429.0,679.1600000000001
+wo_continuous_embedding,w/o continuous embedding,4.0,283.0,14950.0,206.0,7475.0,685.0
+wo_continuous_embedding,w/o continuous embedding,4.5,283.0,15134.0,248.0,7567.0,709.6800000000001
+wo_continuous_embedding,w/o continuous embedding,5.0,283.0,15862.0,174.0,7931.0,687.24
+wo_continuous_embedding,w/o continuous embedding,5.5,283.0,15644.0,198.0,7822.0,694.88
+wo_continuous_embedding,w/o continuous embedding,6.0,283.0,15792.0,238.0,7896.0,717.84
+wo_continuous_embedding,w/o continuous embedding,6.5,300.0,15942.0,184.0,7971.0,710.84
+wo_continuous_embedding,w/o continuous embedding,7.0,289.0,16186.0,220.0,8093.0,722.72
+wo_continuous_embedding,w/o continuous embedding,7.5,302.0,16652.0,210.0,8326.0,740.04
+wo_continuous_embedding,w/o continuous embedding,8.0,293.0,16452.0,208.0,8226.0,726.04
+wo_continuous_embedding,w/o continuous embedding,8.5,283.0,16822.0,204.0,8411.0,721.44
+wo_continuous_embedding,w/o continuous embedding,9.0,283.0,15412.0,226.0,7706.0,704.24
+wo_continuous_embedding,w/o continuous embedding,9.5,283.0,15790.0,176.0,7895.0,686.8
+wo_continuous_embedding,w/o continuous embedding,10.0,283.0,15688.0,210.0,7844.0,701.76
+wo_continuous_embedding,w/o continuous embedding,10.5,290.0,16882.0,184.0,8441.0,719.64
+wo_continuous_embedding,w/o continuous embedding,11.0,292.0,16570.0,232.0,8285.0,739.4000000000001
+wo_continuous_embedding,w/o continuous embedding,11.5,292.0,16450.0,228.0,8225.0,735.0
+wo_continuous_embedding,w/o continuous embedding,12.0,294.0,16798.0,186.0,8399.0,722.96
+wo_continuous_embedding,w/o continuous embedding,12.5,322.0,18042.0,192.0,9021.0,778.84
+wo_continuous_embedding,w/o continuous embedding,13.0,316.0,17738.0,196.0,8869.0,768.76
+wo_continuous_embedding,w/o continuous embedding,13.5,317.0,18064.0,184.0,9032.0,770.28
+wo_continuous_embedding,w/o continuous embedding,14.0,321.0,18440.0,210.0,9220.0,794.8
+wo_continuous_embedding,w/o continuous embedding,14.5,283.0,18096.0,230.0,9048.0,759.9200000000001
+wo_continuous_embedding,w/o continuous embedding,15.0,283.0,18230.0,222.0,9115.0,758.6
+wo_continuous_embedding,w/o continuous embedding,15.5,283.0,18332.0,316.0,9166.0,807.64
+wo_continuous_embedding,w/o continuous embedding,16.0,283.0,18264.0,254.0,9132.0,775.28
+wo_continuous_embedding,w/o continuous embedding,16.5,283.0,18274.0,214.0,9137.0,755.48
+wo_continuous_embedding,w/o continuous embedding,17.0,289.0,18404.0,250.0,9202.0,782.0799999999999
+wo_continuous_embedding,w/o continuous embedding,17.5,294.0,19036.0,242.0,9518.0,795.72
+wo_continuous_embedding,w/o continuous embedding,18.0,283.0,18858.0,236.0,9429.0,778.1600000000001
+wo_continuous_embedding,w/o continuous embedding,18.5,298.0,19748.0,200.0,9874.0,792.96
+wo_continuous_embedding,w/o continuous embedding,19.0,306.0,19630.0,276.0,9815.0,836.6
+wo_continuous_embedding,w/o continuous embedding,19.5,311.0,19890.0,200.0,9945.0,808.8
+wo_continuous_embedding,w/o continuous embedding,20.0,315.0,19588.0,210.0,9794.0,811.76
+wo_continuous_embedding,w/o continuous embedding,20.5,309.0,21244.0,234.0,10622.0,850.88
+wo_continuous_embedding,w/o continuous embedding,21.0,337.0,21376.0,198.0,10688.0,863.52
+wo_grid_assignment,w/o Hungarian,1.0,284.0,14476.0,150.0,7238.0,648.52
+wo_grid_assignment,w/o Hungarian,1.5,293.0,12574.0,142.0,6287.0,615.48
+wo_grid_assignment,w/o Hungarian,2.0,289.0,12516.0,160.0,6258.0,619.3199999999999
+wo_grid_assignment,w/o Hungarian,2.5,284.0,11786.0,130.0,5893.0,584.72
+wo_grid_assignment,w/o Hungarian,3.0,286.0,11446.0,132.0,5723.0,580.9200000000001
+wo_grid_assignment,w/o Hungarian,3.5,290.0,11410.0,142.0,5705.0,589.2
+wo_grid_assignment,w/o Hungarian,4.0,288.0,10664.0,158.0,5332.0,580.28
+wo_grid_assignment,w/o Hungarian,4.5,288.0,10494.0,166.0,5247.0,580.88
+wo_grid_assignment,w/o Hungarian,5.0,290.0,10118.0,146.0,5059.0,565.36
+wo_grid_assignment,w/o Hungarian,5.5,292.0,9786.0,158.0,4893.0,566.72
+wo_grid_assignment,w/o Hungarian,6.0,290.0,8670.0,176.0,4335.0,551.4
+wo_grid_assignment,w/o Hungarian,6.5,285.0,8314.0,134.0,4157.0,518.28
+wo_grid_assignment,w/o Hungarian,7.0,287.0,8086.0,146.0,4043.0,521.72
+wo_grid_assignment,w/o Hungarian,7.5,295.0,7738.0,132.0,3869.0,515.76
+wo_grid_assignment,w/o Hungarian,8.0,302.0,7868.0,110.0,3934.0,514.36
+wo_grid_assignment,w/o Hungarian,8.5,294.0,7706.0,126.0,3853.0,511.12
+wo_grid_assignment,w/o Hungarian,9.0,300.0,7328.0,116.0,3664.0,504.56
+wo_grid_assignment,w/o Hungarian,9.5,304.0,7476.0,124.0,3738.0,515.52
+wo_grid_assignment,w/o Hungarian,10.0,320.0,7302.0,124.0,3651.0,528.04
+wo_grid_assignment,w/o Hungarian,10.5,324.0,7372.0,104.0,3686.0,523.44
+wo_grid_assignment,w/o Hungarian,11.0,323.0,7592.0,124.0,3796.0,536.84
+wo_grid_assignment,w/o Hungarian,11.5,346.0,7574.0,112.0,3787.0,553.48
+wo_grid_assignment,w/o Hungarian,12.0,345.0,7670.0,110.0,3835.0,553.4
+wo_grid_assignment,w/o Hungarian,12.5,359.0,7872.0,106.0,3936.0,569.44
+wo_grid_assignment,w/o Hungarian,13.0,376.0,8058.0,106.0,4029.0,590.16
+wo_grid_assignment,w/o Hungarian,13.5,371.0,8004.0,106.0,4002.0,584.08
+wo_grid_assignment,w/o Hungarian,14.0,403.0,8322.0,106.0,4161.0,622.44
+wo_grid_assignment,w/o Hungarian,14.5,409.0,8544.0,98.0,4272.0,628.88
+wo_grid_assignment,w/o Hungarian,15.0,441.0,8740.0,94.0,4370.0,662.8
+wo_grid_assignment,w/o Hungarian,15.5,433.0,8864.0,94.0,4432.0,657.28
+wo_grid_assignment,w/o Hungarian,16.0,451.0,9098.0,94.0,4549.0,679.96
+wo_grid_assignment,w/o Hungarian,16.5,477.0,9318.0,98.0,4659.0,712.36
+wo_grid_assignment,w/o Hungarian,17.0,506.0,9510.0,104.0,4755.0,748.2
+wo_grid_assignment,w/o Hungarian,17.5,519.0,9814.0,86.0,4907.0,758.28
+wo_grid_assignment,w/o Hungarian,18.0,544.0,10032.0,90.0,5016.0,789.64
+wo_grid_assignment,w/o Hungarian,18.5,530.0,10146.0,108.0,5073.0,786.9200000000001
+wo_grid_assignment,w/o Hungarian,19.0,571.0,10438.0,94.0,5219.0,826.76
+wo_grid_assignment,w/o Hungarian,19.5,590.0,10640.0,94.0,5320.0,849.8
+wo_grid_assignment,w/o Hungarian,20.0,618.0,10784.0,90.0,5392.0,878.6800000000001
+wo_grid_assignment,w/o Hungarian,20.5,635.0,11036.0,88.0,5518.0,899.72
+wo_grid_assignment,w/o Hungarian,21.0,640.0,11278.0,88.0,5639.0,909.56
+wo_shortest_path_routing,w/o shortest-path routing,1.0,670.0,15232.0,138.0,6460.0,1043.6399999999999
+wo_shortest_path_routing,w/o shortest-path routing,1.5,677.0,14656.0,128.0,6328.0,1034.12
+wo_shortest_path_routing,w/o shortest-path routing,2.0,660.0,14464.0,124.0,6371.0,1011.28
+wo_shortest_path_routing,w/o shortest-path routing,2.5,642.0,12650.0,116.0,5679.0,953.0
+wo_shortest_path_routing,w/o shortest-path routing,3.0,615.0,11826.0,118.0,5308.0,910.52
+wo_shortest_path_routing,w/o shortest-path routing,3.5,625.0,11388.0,114.0,5150.0,909.76
+wo_shortest_path_routing,w/o shortest-path routing,4.0,613.0,11198.0,122.0,5057.0,897.96
+wo_shortest_path_routing,w/o shortest-path routing,4.5,599.0,10762.0,114.0,4792.0,871.24
+wo_shortest_path_routing,w/o shortest-path routing,5.0,553.0,9924.0,108.0,4468.0,805.48
+wo_shortest_path_routing,w/o shortest-path routing,5.5,596.0,9764.0,110.0,4396.0,846.28
+wo_shortest_path_routing,w/o shortest-path routing,6.0,515.0,9140.0,122.0,4164.0,758.8
+wo_shortest_path_routing,w/o shortest-path routing,6.5,557.0,9152.0,114.0,4133.0,797.04
+wo_shortest_path_routing,w/o shortest-path routing,7.0,516.0,8924.0,116.0,4059.0,752.48
+wo_shortest_path_routing,w/o shortest-path routing,7.5,515.0,8636.0,114.0,3961.0,744.72
+wo_shortest_path_routing,w/o shortest-path routing,8.0,451.0,8296.0,116.0,3868.0,674.9200000000001
+wo_shortest_path_routing,w/o shortest-path routing,8.5,419.0,7980.0,110.0,3781.0,633.6
+wo_shortest_path_routing,w/o shortest-path routing,9.0,409.0,7894.0,116.0,3749.0,624.88
+wo_shortest_path_routing,w/o shortest-path routing,9.5,449.0,7982.0,108.0,3774.0,662.64
+wo_shortest_path_routing,w/o shortest-path routing,10.0,437.0,7894.0,112.0,3725.0,650.88
+wo_shortest_path_routing,w/o shortest-path routing,10.5,432.0,7788.0,110.0,3699.0,642.76
+wo_shortest_path_routing,w/o shortest-path routing,11.0,448.0,7910.0,112.0,3764.0,662.2
+wo_shortest_path_routing,w/o shortest-path routing,11.5,481.0,8124.0,112.0,3859.0,699.48
+wo_shortest_path_routing,w/o shortest-path routing,12.0,515.0,8420.0,108.0,3986.0,737.4
+wo_shortest_path_routing,w/o shortest-path routing,12.5,523.0,8294.0,106.0,3887.0,741.88
+wo_shortest_path_routing,w/o shortest-path routing,13.0,546.0,8544.0,104.0,4020.0,768.88
+wo_shortest_path_routing,w/o shortest-path routing,13.5,565.0,8678.0,102.0,4067.0,789.56
+wo_shortest_path_routing,w/o shortest-path routing,14.0,640.0,8966.0,106.0,4162.0,872.3199999999999
+wo_shortest_path_routing,w/o shortest-path routing,14.5,646.0,8946.0,104.0,4109.0,876.9200000000001
+wo_shortest_path_routing,w/o shortest-path routing,15.0,659.0,9184.0,102.0,4238.0,893.6800000000001
+wo_shortest_path_routing,w/o shortest-path routing,15.5,733.0,9444.0,102.0,4328.0,972.88
+wo_shortest_path_routing,w/o shortest-path routing,16.0,735.0,9390.0,94.0,4317.0,969.8
+wo_shortest_path_routing,w/o shortest-path routing,16.5,762.0,9668.0,98.0,4449.0,1004.36
+wo_shortest_path_routing,w/o shortest-path routing,17.0,821.0,9924.0,98.0,4521.0,1068.48
+wo_shortest_path_routing,w/o shortest-path routing,17.5,865.0,10328.0,100.0,4732.0,1121.56
+wo_shortest_path_routing,w/o shortest-path routing,18.0,879.0,10530.0,94.0,4828.0,1136.6
+wo_shortest_path_routing,w/o shortest-path routing,18.5,918.0,10928.0,98.0,4981.0,1185.56
+wo_shortest_path_routing,w/o shortest-path routing,19.0,991.0,11170.0,96.0,5125.0,1262.4
+wo_shortest_path_routing,w/o shortest-path routing,19.5,1041.0,11416.0,98.0,5190.0,1318.32
+wo_shortest_path_routing,w/o shortest-path routing,20.0,1063.0,11368.0,96.0,5225.0,1338.3600000000001
+wo_shortest_path_routing,w/o shortest-path routing,20.5,1127.0,11932.0,96.0,5425.0,1413.64
+wo_shortest_path_routing,w/o shortest-path routing,21.0,1176.0,12052.0,98.0,5476.0,1466.04
+wo_all,w/o all,1.0,685.0,16736.0,136.0,6734.0,1087.72
+wo_all,w/o all,1.5,720.0,16898.0,134.0,6738.0,1124.96
+wo_all,w/o all,2.0,691.0,16914.0,132.0,6771.0,1095.28
+wo_all,w/o all,2.5,680.0,16810.0,132.0,6796.0,1082.2
+wo_all,w/o all,3.0,686.0,16422.0,138.0,6699.0,1083.44
+wo_all,w/o all,3.5,685.0,16690.0,130.0,6773.0,1083.8
+wo_all,w/o all,4.0,688.0,17046.0,138.0,6897.0,1097.92
+wo_all,w/o all,4.5,710.0,17022.0,138.0,6805.0,1119.44
+wo_all,w/o all,5.0,711.0,17870.0,130.0,7185.0,1133.4
+wo_all,w/o all,5.5,693.0,17326.0,162.0,7040.0,1120.52
+wo_all,w/o all,6.0,700.0,17738.0,132.0,7147.0,1120.76
+wo_all,w/o all,6.5,691.0,17702.0,150.0,7221.0,1120.04
+wo_all,w/o all,7.0,713.0,18022.0,138.0,7270.0,1142.44
+wo_all,w/o all,7.5,740.0,18386.0,134.0,7328.0,1174.72
+wo_all,w/o all,8.0,740.0,19002.0,138.0,7613.0,1189.04
+wo_all,w/o all,8.5,744.0,19204.0,124.0,7624.0,1190.08
+wo_all,w/o all,9.0,736.0,17886.0,156.0,7199.0,1171.72
+wo_all,w/o all,9.5,700.0,18292.0,148.0,7460.0,1139.8400000000001
+wo_all,w/o all,10.0,704.0,18630.0,134.0,7577.0,1143.6
+wo_all,w/o all,10.5,714.0,18724.0,134.0,7575.0,1155.48
+wo_all,w/o all,11.0,724.0,19448.0,134.0,7948.0,1179.96
+wo_all,w/o all,11.5,735.0,19376.0,150.0,7886.0,1197.52
+wo_all,w/o all,12.0,735.0,20112.0,126.0,8246.0,1200.24
+wo_all,w/o all,12.5,727.0,19804.0,154.0,8080.0,1200.08
+wo_all,w/o all,13.0,734.0,19844.0,154.0,8102.0,1207.88
+wo_all,w/o all,13.5,773.0,20260.0,130.0,8203.0,1243.2
+wo_all,w/o all,14.0,768.0,20074.0,146.0,8228.0,1242.48
+wo_all,w/o all,14.5,711.0,19816.0,148.0,8284.0,1181.32
+wo_all,w/o all,15.0,718.0,20172.0,140.0,8369.0,1191.44
+wo_all,w/o all,15.5,709.0,20082.0,136.0,8388.0,1178.6399999999999
+wo_all,w/o all,16.0,728.0,19728.0,154.0,8203.0,1199.56
+wo_all,w/o all,16.5,712.0,19250.0,154.0,8107.0,1174.0
+wo_all,w/o all,17.0,735.0,20238.0,152.0,8391.0,1215.76
+wo_all,w/o all,17.5,737.0,21210.0,144.0,8858.0,1233.2
+wo_all,w/o all,18.0,741.0,21558.0,148.0,9005.0,1246.16
+wo_all,w/o all,18.5,776.0,22280.0,132.0,9312.0,1287.6
+wo_all,w/o all,19.0,786.0,21214.0,140.0,8895.0,1280.28
+wo_all,w/o all,19.5,788.0,21746.0,158.0,9160.0,1301.92
+wo_all,w/o all,20.0,798.0,22074.0,152.0,9268.0,1315.48
+wo_all,w/o all,20.5,724.0,21702.0,150.0,9283.0,1233.04
+wo_all,w/o all,21.0,724.0,22056.0,140.0,9472.0,1235.12
