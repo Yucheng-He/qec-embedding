@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qec-embedding"
+version = "1.0.0"
+description = "Constructive embedding of quantum error-correcting codes: continuous embedding, grid assignment, and path routing of Tanner graphs."
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "networkx>=3", "matplotlib", "scikit-learn", "pandas"]
+
+[project.optional-dependencies]
+plotly = ["plotly"]
+
+[tool.setuptools]
+packages = ["qec_embedding"]
