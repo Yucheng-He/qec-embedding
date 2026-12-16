@@ -47,6 +47,8 @@ print(m["W"], m["UB"], m["DepthLB"], F)            # DepthLB is ParLB
 | Within-stage substitution (Fig. 9) | `python scripts/within_stage_happy.py --plot fig9.pdf` | `data/happy/continuous_embedding_variant_results.csv` |
 | Cross-stage ablation, nine qLDPC codes (Table I) | `python scripts/ablation_qldpc.py gt32` for each code, then `python scripts/qldpc_ablation_summary.py` | `data/qldpc_ablation/` |
 | HAL comparison (Fig. 10, Tables II-V) | `cd scripts/hal_comparison && python run_suite.py runs.csv gt2:b1_spectral:0 ...`, then `python summarize.py` and `python make_figure.py` | `data/hal_comparison/hal_runs.csv` |
+| Rank test against HAL's hardware cost, terms of J, weight sweep (Sec. IV.D) | `cd scripts/hal_comparison && python rank_test_scores.py`, then `python rank_test_analysis.py` | `data/hal_comparison/rank_test_*.csv`, `termwise_by_code.csv`, `weight_sweep.csv` |
+| Hardware budgets and routing tiers (Sec. IV.D) | `cd scripts/hal_comparison && python budget_tiers.py` | `data/hal_comparison/hal_budget_tiers.csv` |
 | Neutral-atom shuttling model (Sec. IV.E, Fig. 11) | `cd scripts/neutral_atom && python run_neutral_atom.py`, then `python analyze_neutral_atom.py` | `data/neutral_atom/` |
 
 The code keys of the nine qLDPC codes are listed in `scripts/hal_comparison/hal_codes.py`;
