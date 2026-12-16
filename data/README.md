@@ -9,6 +9,18 @@
   (`num_tiers`, `avg_coupler_length`, `max_avg_face_switches`, `avg_tsvs_per_edge`,
   their normalized values, and `hardware_complexity`), plus `key`, `method`, and `seed`.
   Rows with `ok != True` are failed runs and are ignored by `summarize.py`.
+* `hal_comparison/rank_test_per_run.csv`: for each distinct first-tier placement of the HAL runs,
+  the geometric cost `J` and its terms (`F`, `UB`, `ParLB`, `W`, `mean_len` = W per edge), with the
+  run's `key`, `code`, `method`, `seed`, `C_hw`, `num_tiers`, and `avg_coupler_length`.
+* `hal_comparison/rank_test_summary.csv`: within-code Spearman correlation of `J` with `C_hw`
+  (`rho_J`, 95% bootstrap interval `ci_lo`-`ci_hi`), and the rank in `C_hw` of the placement with the
+  lowest `J`.
+* `hal_comparison/termwise_by_code.csv`: within-code correlations of `F`, `UB`, and `ParLB` with
+  `C_hw` (with bootstrap intervals) and between the terms.
+* `hal_comparison/weight_sweep.csv`: pooled, smallest, and largest within-code correlation of
+  `F + a*UB + b*ParLB` with `C_hw`.
+* `hal_comparison/hal_budget_tiers.csv`: per code, the range of `C_hw` of our placements, the smallest
+  `C_hw` of HAL's placements, and the smallest number of routing tiers of each.
 * `neutral_atom/neutral_atom_costs.csv`: one row per placement for the neutral-atom model (Sec. IV.E),
   with `key`, `code`, `method`, `seed`, the geometric cost `J` and its terms `F`, `UB`, `ParLB`, `W`,
   and the shuttling costs `A` (T_ind), `B` (N_AOD), and `D` (total travel distance), averaged over five
