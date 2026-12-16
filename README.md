@@ -47,9 +47,32 @@ print(m["W"], m["UB"], m["DepthLB"], F)            # DepthLB is ParLB
 | Within-stage substitution (Fig. 9) | `python scripts/within_stage_happy.py --plot fig9.pdf` | `data/happy/continuous_embedding_variant_results.csv` |
 | Cross-stage ablation, nine qLDPC codes (Table I) | `python scripts/ablation_qldpc.py gt32` for each code, then `python scripts/qldpc_ablation_summary.py` | `data/qldpc_ablation/` |
 | HAL comparison (Fig. 10, Tables II-V) | `cd scripts/hal_comparison && python run_suite.py runs.csv gt2:b1_spectral:0 ...`, then `python summarize.py` and `python make_figure.py` | `data/hal_comparison/hal_runs.csv` |
+| Neutral-atom shuttling model (Sec. IV.E, Fig. 11) | `cd scripts/neutral_atom && python run_neutral_atom.py`, then `python analyze_neutral_atom.py` | `data/neutral_atom/` |
 
 The code keys of the nine qLDPC codes are listed in `scripts/hal_comparison/hal_codes.py`;
 `run_suite.py` documents the methods and the seeds used in the paper.
+
+### Neutral-atom shuttling model
+
+`scripts/neutral_atom/shuttling.py` scores a placement for a neutral-atom array in which the data
+atoms stay at their home sites and the check ancillas are shuttled. The data-check interactions are
+split into gate layers by an edge coloring of the bipartite Tanner graph with Delta colors (Konig's
+alternating-path method), using five random edge orders per code. In each layer every active ancilla
+moves to its next data qubit, and all ancillas return home after the last layer. Two costs are
+reported:
+
+* `A` = T_ind: shuttling time when atoms move independently, the sum over layers of the largest
+  sqrt(d), where d is the move length in lattice units (Xu et al., Nat. Phys. 20, 1084 (2024)).
+* `B` = N_AOD: a lower bound on the number of collective AOD moves, the sum over layers of the number
+  of distinct nonzero displacement vectors.
+
+`run_neutral_atom.py` evaluates our placements (spectral, MDS, spring), HAL's placements, HAL's toric
+placement of the BB codes, and random placements, with the same codes and seeds as the HAL comparison.
+`analyze_neutral_atom.py` computes the within-code Spearman correlations with bootstrap intervals and
+the comparisons reported in the paper.
+The results in `data/neutral_atom/` were produced with Python 3.11, qLDPC 0.0.24, NumPy 2.4.6,
+SciPy 1.17.1, and NetworkX 3.6.1 on Linux. HAL's randomized placements can differ slightly with other
+versions.
 
 ### Note on spectral embeddings
 
@@ -73,7 +96,8 @@ SciPy 1.18.1, NetworkX 3.7, and scikit-learn 1.9.1 on Linux, and are reproduced 
 
 ```
 qec_embedding/   package: codes, Tanner graphs, 2D and 3D pipelines, ablation baselines, plotting
-scripts/         one script per figure or table of the paper
+scripts/         one script per figure or table of the paper (HAL comparison and
+                 neutral-atom model in their own folders)
 data/            results used in the paper
 ```
 
